@@ -1,4 +1,4 @@
-/* Page behaviour: reveal-on-scroll, frosted nav border, active nav link, mobile menu. */
+/* Page behaviour: reveal-on-scroll, frosted nav border, active nav link, mobile menu, subtle portrait tilt. */
 (function () {
   document.documentElement.classList.add('js');
   const $ = (s, r = document) => r.querySelector(s);
@@ -33,7 +33,7 @@
         links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
       }
     }), { rootMargin: '-45% 0px -50% 0px' });
-    ['top', 'skills', 'toolkit', 'process', 'about', 'contact'].forEach(id => {
+    ['top', 'skills', 'toolkit', 'experience', 'credentials', 'contact'].forEach(id => {
       const s = document.getElementById(id);
       if (s) so.observe(s);
     });
@@ -50,6 +50,21 @@
   btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
   links.forEach(a => a.addEventListener('click', () => setMenu(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  /* subtle interactive depth on hero portrait frame */
+  const stage = $('#heroStage');
+  const frame = $('#portraitFrame');
+  if (stage && frame && !reduce && matchMedia('(pointer:fine)').matches) {
+    stage.addEventListener('pointermove', e => {
+      const r = stage.getBoundingClientRect();
+      const dx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      const dy = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      frame.style.transform = `perspective(900px) rotateY(${dx * 4}deg) rotateX(${-dy * 4}deg)`;
+    });
+    stage.addEventListener('pointerleave', () => {
+      frame.style.transform = '';
+    });
+  }
 
   const yr = $('#yr');
   if (yr) yr.textContent = new Date().getFullYear();

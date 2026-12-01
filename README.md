@@ -1,28 +1,23 @@
-# MADHURIMA — Data Analyst Portfolio
+# MADHURIMA K — Senior Process Executive & Data Analyst Portfolio
 
-Personal portfolio website for **Madhurima**, a **Data Analyst** specializing in SQL, Python, Business Intelligence (Power BI / Tableau), statistical analysis, and executive reporting.
+Personal portfolio website for **Madhurima K**, a **Senior Process Executive & Data Analyst** based in Bengaluru, India, with over 5 years of experience in data processing, Power BI reporting, Microsoft Excel, quality assurance, and operational efficiency.
 
-Built as a lightweight, zero-build static site using semantic HTML, custom CSS, and vanilla JavaScript, featuring an interactive Three.js 3D analytics scene in the hero.
+Built as a fast, zero-build, zero-dependency static website using semantic HTML, custom CSS, and vanilla JavaScript.
 
 ---
 
 ## Features
 
-- **Interactive 3D Hero (`js/hero3d.js`)**: Glossy gradient-blue 3D analytics tile with extruded rising bars and trend line, orbited by a KPI ring, SQL database stack, and forecast bar cluster — with pointer/scroll parallax, `IntersectionObserver` & tab-visibility pausing, `prefers-reduced-motion` support, and an SVG fallback (`assets/logo-mark.svg`) when WebGL is unavailable.
-- **Core Capabilities (`#skills`)**: Three structured pillars covering **Data Prep & Querying** (SQL, Python/Pandas, Data Governance), **BI & Visualization** (Executive Dashboards, Data Storytelling, Self-Serve Reporting), and **Statistical Analysis & Strategy** (A/B Testing, Forecasting & Cohort Analytics).
-- **Technical Toolkit (`#toolkit`)**: Four-card stack overview highlighting SQL & Cloud Warehouses, Python & Data Stack, BI & Dashboards, and Spreadsheets & Stats.
-- **Analytical Process (`#process`)**: Dark four-step workflow (*Frame → Audit → Model → Ship*) paired with a portfolio pass card.
-- **About (`#about`)**: Profile overview, focus domains, core deliverables, and one-click Gmail / copy-email actions.
-- **Smart Contact Form (`#contact`, `js/contact.js`, `js/links.js`)**: Validates inquiry details and opens a pre-filled Gmail compose window tailored to desktop web, Android (`intent:`), or iOS (`googlegmail://`), with fallback controls (**Open Gmail**, **Gmail on web**, **Mail app**, and **Copy brief**).
-
----
-
-## Tech Stack
-
-- **HTML5 & CSS3** (`index.html`, `css/site.css`) — CSS custom properties, responsive grids, frosted sticky navigation, and scroll-reveal transitions.
-- **Vanilla JavaScript** (`js/*.js`) — Zero framework or build step required.
-- **Three.js `0.169.0`** — Loaded via native `<script type="importmap">` from `unpkg.com` for the hero 3D scene.
-- **Google Fonts** — `Inter` and `JetBrains Mono`.
+- **Editorial Hero & Portrait (`index.html`, `assets/madhurima.jpg`)**: Framed portrait (`600x800`) with subtle pointer-tilt depth, floating status stickers, and key highlights (`5+ Yrs Experience`, `Power BI & Excel`, `QC, DRS & Pro42`).
+- **Warm Ivory & Garnet Color Theme (`css/site.css`)**: Custom palette (`#faf7f2` alabaster silk, `#161314` obsidian ink, `#b81d38` garnet crimson, `#140d10` espresso-plum dark band) with frosted sticky navigation, angled marquee, and scroll-reveal animations.
+- **Skills & Competencies (`#skills`)**:
+  - **01 Business Intelligence & Reporting** — Power BI Dashboard Development & Data Modeling, Microsoft Excel (Advanced Functions, Pivot Tables, VLOOKUP/XLOOKUP), Data Analysis & BI Reporting.
+  - **02 Data Validation, QC & Annotation** — Quality Control (QC) for labeled datasets, DRS & Pro42 auditor form verification, video emotion annotation & text/document data labeling.
+  - **03 Operations, Risk & Execution** — Risk identification & error correction, policy adherence, attention to detail, and process improvement.
+- **Tools & Platforms (`#toolkit`)**: Dedicated stack cards for Power BI, Microsoft Excel, DRS & Pro42, and Annotation & Labeling.
+- **Work History (`#experience`)**: Dark showcase section detailing 5+ years at **Augtech NextWealth IT Services Private Limited** (Remote) across Process Executive (Data Labeling & BI Reporting) and Video Annotator (Client: Moj App).
+- **Summary & Credentials (`#credentials`)**: Professional summary, direct phone/email/LinkedIn actions, Power BI certifications (`07/2026`), and Bachelor of Arts degree (`04/2020`).
+- **Smart Contact Form (`#contact`, `js/contact.js`, `js/links.js`)**: Opens a pre-filled Gmail compose window across desktop web, Android (`intent:`), and iOS (`googlegmail://`), with fallback controls (**Open Gmail**, **Gmail on web**, **Mail app**, and **Copy brief**).
 
 ---
 
@@ -32,23 +27,23 @@ Built as a lightweight, zero-build static site using semantic HTML, custom CSS, 
 .
 ├── index.html             # Single-page portfolio markup & inline SVG brand symbol
 ├── css/
-│   └── site.css           # Design tokens, layout, components, and responsive styles
+│   └── site.css           # Warm Ivory + Garnet theme tokens, layout, and responsive styles
 ├── js/
-│   ├── hero3d.js          # Three.js WebGL analytics hero scene (ES module)
-│   ├── site.js            # Scroll reveal, active nav highlighting, mobile menu, footer year
+│   ├── site.js            # Scroll reveal, active nav highlighting, mobile menu, portrait tilt
 │   ├── links.js           # Device-aware Gmail handoff, toast notifications, clipboard helper
 │   └── contact.js         # Contact form composition, email sync, and fallback actions
 └── assets/
-    ├── favicon.svg        # Analytics icon favicon
-    ├── logo-mark.svg      # Hero fallback & brand mark SVG
-    └── logo.svg           # Full MADHURIMA brand lockup SVG
+    ├── madhurima.jpg      # Resized portrait photo (600x800)
+    ├── favicon.svg        # Garnet analytics icon favicon
+    ├── logo-mark.svg      # Brand mark SVG
+    └── logo.svg           # Full MADHURIMA K brand lockup SVG
 ```
 
 ---
 
 ## Running Locally
 
-Because `js/hero3d.js` is loaded as an ES module (`<script type="module">`) with an `importmap`, serve the folder over a local HTTP server instead of opening `index.html` via `file://`:
+Open `index.html` directly in any browser or serve the directory over a local HTTP server:
 
 ```bash
 # Python 3
@@ -58,21 +53,13 @@ python -m http.server 8080
 npx serve .
 ```
 
-Then open `http://localhost:8080` in your browser.
-
----
-
-## Customization
-
-- **Contact Email**: Update `TO` in `js/contact.js` and the `mailto:` / `data-to` attributes in `index.html`.
-- **Theme & Colors**: Edit the CSS custom properties inside `:root` at the top of `css/site.css`.
-- **Skills, Toolkit & Bio**: Update the corresponding sections in `index.html`.
+Then visit `http://localhost:8080`.
 
 ---
 
 ## Deployment
 
-No build step is required. Deploy directly to any static hosting provider:
+No build step is required. Push to GitHub and deploy directly with:
 
-- **GitHub Pages**: Push to GitHub and enable Pages from the repository root (`main` branch, `/` folder).
-- **Vercel / Netlify / Cloudflare Pages**: Connect the repository with no build command and `.` as the publish directory.
+- **GitHub Pages** (`main` branch, `/` root folder)
+- **Vercel / Netlify / Cloudflare Pages** (no build command, `.` publish directory)

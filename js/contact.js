@@ -1,8 +1,8 @@
-/* Contact: builds a pre-filled Gmail compose window addressed to Madhurima,
+/* Contact: builds a pre-filled Gmail compose window addressed to Madhurima K,
    with tap-through fallback buttons and one-click brief copy. */
 (function () {
   const M = window.MADHURIMA = window.MADHURIMA || {};
-  const TO = 'madhurima.analytics@gmail.com';
+  const TO = 'madhurimak1996@gmail.com';
   const enc = encodeURIComponent;
   const ua = navigator.userAgent || '';
   const isAndroid = /Android/i.test(ua);
@@ -45,20 +45,20 @@
     const who = g('contact');
     const need = g('need');
     const msg = g('msg');
-    const subject = `Data Analyst Inquiry — ${name} (${need})`;
+    const subject = `Opportunity / Inquiry — ${name} (${need})`;
     const body = [
       'Hi Madhurima,',
       '',
-      'I reached out through your Data Analyst portfolio.',
+      'I reached out through your portfolio website.',
       '',
       `Name: ${name}`,
-      `Email / LinkedIn: ${who}`,
+      `Email / Phone: ${who}`,
       `Inquiry: ${need}`,
       '',
       'Details:',
       msg || '(to discuss)',
       '',
-      '— sent from Madhurima portfolio'
+      '— sent from Madhurima K portfolio'
     ].join('\n');
     return { name, who, subject, body };
   }
