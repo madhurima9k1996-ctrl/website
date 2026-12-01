@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MADHURIMA — Data Analyst</title>
+<meta name="description" content="Madhurima — Data Analyst portfolio: SQL, Python, Power BI, Tableau, statistical analysis, forecasting, and executive business intelligence.">
+<meta property="og:title" content="MADHURIMA — Data Analyst">
+<meta property="og:description" content="Turning raw datasets into clear KPIs, interactive dashboards, and actionable business decisions.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f5f5f7">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- three.js is used for the interactive 3D analytics scene in the hero -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.169.0/build/three.module.min.js",
+  "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="mGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18a8fc"/>
+      <stop offset="1" stop-color="#030d9e"/>
+    </linearGradient>
+  </defs>
+  <symbol id="brand-mark" viewBox="0 0 420 420">
+    <rect x="0" y="0" width="420" height="420" rx="96" fill="url(#mGrad)"/>
+    <rect x="86" y="218" width="52" height="106" rx="16" fill="#ffffff"/>
+    <rect x="184" y="162" width="52" height="162" rx="16" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="282" y="106" width="52" height="218" rx="16" fill="#ffffff"/>
+    <path d="M98 164 L182 108 L232 136 L314 78" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="98" cy="164" r="16" fill="#ff5470"/>
+    <circle cx="182" cy="108" r="14" fill="#ffffff"/>
+    <circle cx="232" cy="136" r="14" fill="#ffffff"/>
+    <circle cx="314" cy="78" r="16" fill="#ffffff"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="MADHURIMA — Data Analyst home">
+      <svg class="b-mark" viewBox="0 0 420 420" aria-hidden="true"><use href="#brand-mark"/></svg>
+      <span class="b-word-txt">MADHURIMA</span>
+    </a>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="#skills">Skills</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sm btn-ink nav-cta" href="#contact">Get in touch</a>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="tag rv"><span class="dot" aria-hidden="true"></span>MADHURIMA — Data Analyst</p>
+      <h1 class="display rv">Turn raw data into <span class="hl">clear</span> decisions.</h1>
+      <p class="lead rv">Data Analyst specializing in <b>SQL</b>, <b>Python</b>, <b>BI dashboards</b> and <b>statistical storytelling</b> — turning messy datasets into insight teams act on.</p>
+      <div class="cta rv">
+        <a class="btn btn-blue" href="#contact">Get in touch <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-line" href="#skills">Explore capabilities</a>
+      </div>
+      <ul class="hero-meta rv" aria-label="Core Focus Areas">
+        <li><span class="mono">01</span>SQL &amp; Modeling</li>
+        <li><span class="mono">02</span>BI &amp; Dashboards</li>
+        <li><span class="mono">03</span>Python &amp; Insights</li>
+      </ul>
+    </div>
+
+    <div class="hero-stage rv" id="hero3d" aria-hidden="true">
+      <img class="h3-fallback" src="assets/logo-mark.svg" alt="" width="260" height="260">
+      <span class="sticker s1">SQL · Python · BI</span>
+      <span class="sticker s2">Clean data, clear KPIs</span>
+      <span class="sticker s3"><i></i>Open to roles</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track">
+    <span>SQL Querying</span><b>✦</b><span>Python &amp; Pandas</span><b>✦</b><span>Power BI</span><b>✦</b><span>Tableau</span><b>✦</b><span>Data Cleaning</span><b>✦</b><span>A/B Testing</span><b>✦</b><span>Cohort Analysis</span><b>✦</b><span>Forecasting</span><b>✦</b>
+    <span>SQL Querying</span><b>✦</b><span>Python &amp; Pandas</span><b>✦</b><span>Power BI</span><b>✦</b><span>Tableau</span><b>✦</b><span>Data Cleaning</span><b>✦</b><span>A/B Testing</span><b>✦</b><span>Cohort Analysis</span><b>✦</b><span>Forecasting</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ============ SKILLS & CAPABILITIES ============ -->
+<section class="sec" id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow"><span>Stop 01</span>Core Capabilities</p>
+      <h2 class="h2" id="skills-h">Three pillars.<br><span class="muted">One analytical edge.</span></h2>
+    </header>
+
+    <!-- 01 Data Engineering & Prep -->
+    <div class="dept rv">
+      <div class="dept-head">
+        <span class="dept-num" aria-hidden="true">01</span>
+        <div>
+          <h3 class="h3">Data Prep &amp; Querying</h3>
+          <p>Clean, structured, and reliable tables before a single chart is built.</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13"/><path d="M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></div>
+          <p class="kicker">SQL &amp; Warehousing</p>
+          <h4>Queries built for <em>scale.</em></h4>
+          <p>Complex joins, CTEs, window functions, and schema optimization across relational and cloud warehouses.</p>
+          <ul class="chips"><li>SQL</li><li>PostgreSQL</li><li>BigQuery</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.4"/><path d="M3 8.5h18M8 13l-2 2 2 2M11.5 17l1.5-4.5M16 13l2 2-2 2"/></svg></div>
+          <p class="kicker">Python &amp; Automation</p>
+          <h4>Pipelines that <em>clean</em> themselves.</h4>
+          <p>Automated ETL scripts, anomaly detection, and reproducible notebooks using Pandas and NumPy.</p>
+          <ul class="chips"><li>Python</li><li>Pandas</li><li>ETL</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3.4 8.5 8 9.8 4.6-1.3 8-4.8 8-9.8V7z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <p class="kicker">Data Governance</p>
+          <h4>Numbers everyone <em>trusts.</em></h4>
+          <p>Deduplication, validation checks, star-schema modeling, and clear metric definitions across teams.</p>
+          <ul class="chips"><li>Star Schema</li><li>QA</li><li>Docs</li></ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- 02 Business Intelligence & Visualization -->
+    <div class="dept rv">
+      <div class="dept-head">
+        <span class="dept-num" aria-hidden="true">02</span>
+        <div>
+          <h3 class="h3">BI &amp; Visualization</h3>
+          <p>Dashboards designed for clarity — surfacing signal without overwhelming stakeholders.</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.6"/><rect x="13" y="3" width="8" height="5" rx="1.6"/><rect x="13" y="10" width="8" height="11" rx="1.6"/><rect x="3" y="13" width="8" height="8" rx="1.6"/></svg></div>
+          <p class="kicker">Executive Dashboards</p>
+          <h4>KPIs at a <em>single</em> glance.</h4>
+          <p>Interactive Power BI and Tableau dashboards tailored for leadership, revenue, and operations teams.</p>
+          <ul class="chips"><li>Power BI</li><li>Tableau</li><li>DAX</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M6 15l4-5 4 3 5-7"/><circle cx="6" cy="15" r="1.2"/><circle cx="10" cy="10" r="1.2"/><circle cx="14" cy="13" r="1.2"/><circle cx="19" cy="6" r="1.2"/></svg></div>
+          <p class="kicker">Data Storytelling</p>
+          <h4>Charts that <em>answer</em> why.</h4>
+          <p>Clean visual hierarchy and narrative decks that turn variance and trends into clear next steps.</p>
+          <ul class="chips"><li>Looker</li><li>Excel</li><li>Decks</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg></div>
+          <p class="kicker">Self-Serve Reporting</p>
+          <h4>Answers without the <em>wait.</em></h4>
+          <p>Parameterized views, scheduled refreshes, and drill-through workflows that empower business users.</p>
+          <ul class="chips"><li>Drilldown</li><li>RLS</li><li>Live Sync</li></ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- 03 Statistical Analysis & Strategy -->
+    <div class="dept rv">
+      <div class="dept-head">
+        <span class="dept-num" aria-hidden="true">03</span>
+        <div>
+          <h3 class="h3">Statistical Analysis &amp; Strategy</h3>
+          <p>Going past what happened to quantify why it moved and what comes next.</p>
+        </div>
+      </div>
+      <div class="grid g2">
+        <article class="card card-wide">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div>
+          <p class="kicker">Experimentation &amp; A/B Testing</p>
+          <h4>Confidence backed by <em>math.</em></h4>
+          <p>Hypothesis framing, sample sizing, statistical significance testing, and uplift attribution across funnels.</p>
+          <ul class="chips"><li>A/B Tests</li><li>p-value</li><li>Uplift</li></ul>
+          <div class="viz viz-target" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+        </article>
+        <article class="card card-wide">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></div>
+          <p class="kicker">Forecasting &amp; Cohort Analytics</p>
+          <h4>See what happens <em>next.</em></h4>
+          <p>Retention curves, churn drivers, LTV modeling, and time-series projections for smarter planning.</p>
+          <ul class="chips"><li>Cohorts</li><li>LTV</li><li>Time-Series</li></ul>
+          <div class="viz viz-bars" aria-hidden="true"><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:88%"></i></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNICAL TOOLKIT ============ -->
+<section class="sec toolkit-sec" id="toolkit" aria-labelledby="tk-h">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow"><span>Stop 02</span>Technical Toolkit</p>
+      <h2 class="h2" id="tk-h">Tools built for<br><span class="muted">speed and precision.</span></h2>
+    </header>
+    <ul class="tools">
+      <li class="tool rv">
+        <div class="tool-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <ellipse cx="24" cy="12" rx="14" ry="5"/>
+            <path d="M10 12v24c0 2.8 6.3 5 14 5s14-2.2 14-5V12"/>
+            <path class="accent" d="M10 24c0 2.8 6.3 5 14 5s14-2.2 14-5"/>
+          </svg>
+        </div>
+        <div class="tool-cap"><b>SQL &amp; Cloud Warehouses</b><span class="mono">PostgreSQL · BigQuery · Snowflake</span></div>
+      </li>
+      <li class="tool rv">
+        <div class="tool-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <rect x="6" y="8" width="36" height="32" rx="5"/>
+            <path d="M6 16h36"/>
+            <path class="accent" d="M16 25l-4 4 4 4M22 33l4-9M32 25l4 4-4 4"/>
+          </svg>
+        </div>
+        <div class="tool-cap"><b>Python &amp; Data Stack</b><span class="mono">Pandas · NumPy · Matplotlib</span></div>
+      </li>
+      <li class="tool rv">
+        <div class="tool-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <rect x="8" y="26" width="8" height="14" rx="2"/>
+            <rect class="accent" x="20" y="18" width="8" height="22" rx="2"/>
+            <rect x="32" y="10" width="8" height="30" rx="2"/>
+          </svg>
+        </div>
+        <div class="tool-cap"><b>BI &amp; Dashboards</b><span class="mono">Power BI · Tableau · Looker Studio</span></div>
+        <span class="tool-tag">Daily Driver</span>
+      </li>
+      <li class="tool rv">
+        <div class="tool-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <rect x="8" y="8" width="32" height="32" rx="4"/>
+            <path d="M8 18h32M8 28h32M20 8v32"/>
+            <path class="accent" d="M25 23h10M25 33h7"/>
+          </svg>
+        </div>
+        <div class="tool-cap"><b>Spreadsheets &amp; Stats</b><span class="mono">Excel · Power Query · A/B Testing</span></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PROCESS (dark) ============ -->
+<section class="sec dark" id="process" aria-labelledby="proc-h">
+  <div class="wrap">
+    <div class="proc-top">
+      <header class="sec-head rv">
+        <p class="eyebrow"><span>Stop 03</span>How I work</p>
+        <h2 class="h2" id="proc-h">From raw tables to action,<br><span class="muted">in four moves.</span></h2>
+      </header>
+
+      <div class="pass rv" aria-hidden="true">
+        <div class="pass-l">
+          <p class="mono">MADHURIMA / ANALYTICS PASS</p>
+          <p class="pass-t">Valid for clear<br>data decisions</p>
+          <p class="mono dim">Frame · Audit · Model · Ship</p>
+        </div>
+        <div class="pass-r">
+          <svg viewBox="0 0 420 420"><use href="#brand-mark"/></svg>
+          <p class="mono">Data ready</p>
+        </div>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li class="step rv"><span class="mono">01</span><h3>Frame</h3><p>Align on the business question, North Star metric, and the exact decision the analysis needs to unlock.</p></li>
+      <li class="step rv"><span class="mono">02</span><h3>Audit</h3><p>Profile source tables, resolve nulls and schema drift, and build clean, reproducible SQL and Python pipelines.</p></li>
+      <li class="step rv"><span class="mono">03</span><h3>Model</h3><p>Run cohort, funnel, variance, or statistical tests to isolate what genuinely moves performance.</p></li>
+      <li class="step rv"><span class="mono">04</span><h3>Ship</h3><p>Deliver interactive dashboards, automated refreshes, and plain-English recommendations teams act on.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow"><span>Stop 04</span>About</p>
+      <h2 class="h2" id="about-h">Meet Madhurima.<br><span class="muted">Data Analyst.</span></h2>
+    </header>
+
+    <div class="about-grid">
+      <article class="profile-card rv">
+        <div>
+          <div class="mate-top">
+            <span class="av" aria-hidden="true">MA</span>
+            <div>
+              <h3>Madhurima</h3>
+              <span class="badge">Data Analyst</span>
+            </div>
+          </div>
+          <p class="bio" style="margin-top:24px">
+            I bridge raw data and business strategy. With a sharp focus on <b>SQL</b>, <b>Python</b>, and <b>BI visualization</b>, I turn fragmented operational datasets into dependable metrics, intuitive dashboards, and clear analytical narratives that help teams move faster with confidence.
+          </p>
+        </div>
+        <div class="acts">
+          <a class="act" href="mailto:madhurima.analytics@gmail.com" data-gm data-to="madhurima.analytics@gmail.com" data-subject="Hello Madhurima — Data Analyst Portfolio" data-body="Hi Madhurima,&#10;&#10;I came across your Data Analyst portfolio and would love to connect.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="m4 7.6 8 5.8 8-5.8"/></svg>
+            Write via Gmail
+          </a>
+          <button class="act" type="button" id="copyMail">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy email
+          </button>
+        </div>
+      </article>
+
+      <div class="about-cards">
+        <article class="about-item rv">
+          <p class="kicker">Focus Domains</p>
+          <h4>Product, Revenue &amp; Operations</h4>
+          <p>Customer retention, funnel conversion, marketing attribution, unit economics, and operational efficiency.</p>
+        </article>
+        <article class="about-item rv">
+          <p class="kicker">Core Deliverables</p>
+          <h4>Pipelines, Dashboards &amp; Deep-Dives</h4>
+          <p>Clean SQL data models, automated Python workflows, executive Power BI / Tableau suites, and KPI reviews.</p>
+        </article>
+        <article class="about-item rv">
+          <p class="kicker">Collaboration</p>
+          <h4>Open to Data Analyst Roles &amp; Consulting</h4>
+          <p>Available for full-time Data Analyst / BI Analyst positions as well as focused analytics engagements.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div class="ct-box rv">
+      <div class="ct-copy">
+        <p class="eyebrow"><span>Final stop</span>Get in touch</p>
+        <h2 class="h2" id="ct-h">Let&rsquo;s turn your data into clarity.</h2>
+        <p class="lead">Hiring a Data Analyst or planning an analytics build? Share a quick note and your message opens in Gmail, ready to send.</p>
+        <dl class="ct-info">
+          <div><dt class="mono">Write</dt><dd><a href="mailto:madhurima.analytics@gmail.com" data-mail data-gm data-to="madhurima.analytics@gmail.com" data-subject="Data Analyst Inquiry">madhurima.analytics@gmail.com</a></dd></div>
+          <div><dt class="mono">Focus</dt><dd>Data Analysis · Business Intelligence · SQL &amp; Python</dd></div>
+        </dl>
+      </div>
+
+      <form id="cform" class="form" novalidate>
+        <label><span>Your name</span><input name="name" autocomplete="name" placeholder="Full name" required></label>
+        <label><span>Email or LinkedIn</span><input name="contact" autocomplete="email" placeholder="you@company.com" required></label>
+        <label><span>What are you looking for?</span>
+          <select name="need">
+            <option>Full-time Data Analyst role</option>
+            <option>BI &amp; Dashboard build</option>
+            <option>SQL / Python data pipeline</option>
+            <option>Ad-hoc analysis &amp; reporting</option>
+            <option>Analytics consulting</option>
+          </select>
+        </label>
+        <label><span>Tell me a little</span><textarea name="msg" rows="3" placeholder="Role, dataset, timeline, or goal…"></textarea></label>
+        <button type="submit" class="btn btn-blue btn-full">Send via Gmail <span aria-hidden="true">&rarr;</span></button>
+        <p class="status" id="cstatus" role="status"></p>
+        <div class="alt" id="calt" hidden>
+          <a id="aApp" class="alt-main" href="#" rel="noopener">Open Gmail</a>
+          <a id="aWeb" href="#" target="_blank" rel="noopener" hidden>Gmail on web</a>
+          <a id="aMail" href="#">Mail app</a>
+          <button type="button" id="aCopy">Copy brief</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-word-txt" aria-hidden="true">MADHURIMA</p>
+    <div class="foot-row">
+      <span>MADHURIMA — Data Analyst</span>
+      <span>&copy; <span id="yr">2026</span></span>
+      <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/links.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/site.js"></script>
+<script type="module" src="js/hero3d.js"></script>
+</body>
+</html>
